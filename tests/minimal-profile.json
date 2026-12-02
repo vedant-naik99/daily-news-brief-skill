@@ -1,0 +1,7 @@
+{
+  "reader": {"name": "Sam", "role": "nurse", "goals": ["stay informed"]},
+  "coverage": {"regions": ["United Kingdom"]},
+  "sections": [{"title": "Health & NHS", "focus": "NHS policy, staffing, major medical research", "stories": 3}],
+  "style": {"read_minutes": 3, "links": true},
+  "delivery": {"destination": "connector", "format": "gmail", "target": "sam@example.com"}
+}

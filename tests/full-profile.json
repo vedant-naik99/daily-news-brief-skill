@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill_name": "alex-news-brief",
+  "reader": {"name": "Alex", "role": "MBA student interested in commerce-technology consulting", "goals": ["stay informed", "interviews and group discussions", "do better at work"]},
+  "coverage": {"regions": ["India", "Global"], "window": "previous_day", "watchlist": ["SAP Commerce Cloud", "SAP Joule", "Salesforce Commerce Cloud", "Shopify"], "exclude": ["celebrity gossip"]},
+  "sections": [
+    {"title": "India business", "focus": "corporate results, major company moves, sectors, startups", "stories": "4-5"},
+    {"title": "Global business", "focus": "big-company, trade and macro stories from the US, Europe and Asia", "stories": "4-5"},
+    {"title": "Policy & economy", "focus": "RBI, budget, GST, SEBI, macro data, global central banks", "stories": "2-3"},
+    {"title": "Deals & funding", "focus": "M&A, funding rounds, IPOs; India first then global", "stories": "2-4"},
+    {"title": "Commerce, AI & SAP", "focus": "SAP news, AI in commerce and retail, e-commerce and quick commerce, major AI model and regulation news, commerce-platform competitors", "stories": "4-5"}
+  ],
+  "sources": {"prefer": ["Economic Times", "Mint", "Business Standard", "Reuters", "Bloomberg", "SAP News Center"], "avoid": [], "paywall": "include_marked"},
+  "style": {"read_minutes": 10, "story_format": "summary", "why_it_matters": true, "lens": "an MBA student heading into commerce-technology consulting", "tone": "neutral", "language": "English", "links": true},
+  "extras": {
+    "top_stories": 3, "markets": ["Sensex", "Nifty 50", "USD-INR", "Brent crude", "Gold", "S&P 500", "Nasdaq"],
+    "watch_today": true, "concept_of_day": "commerce and consulting",
+    "reading_list": {"count": 8, "from": "McKinsey, BCG, Bain, Accenture, Gartner"},
+    "number_of_day": false, "quote_of_day": false,
+    "custom": [{"title": "SAP corner", "description": "SAP Commerce Cloud release updates and system-integrator commerce practice news, each with a one-line relevance note"}],
+    "weekly_wrap": {"day": "Sunday", "includes": "the week's 5 biggest themes, number of the week, weekly markets table, SAP & commerce roundup, best 5 reads, next week's calendar"}
+  },
+  "delivery": {"destination": "document", "format": null, "target": null, "notification_summary": true},
+  "schedule": {"timezone": "Asia/Kolkata", "time": "08:45", "days": "daily"}
+}
